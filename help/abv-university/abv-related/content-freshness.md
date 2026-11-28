@@ -32,7 +32,7 @@ Questo video illustra:
 * Come legge i segnali di data provenienti dalla pagina, dal server e dalla sitemap e ignora le ripubblicazioni tecniche
 * Come rivedere un suggerimento e distribuirlo all’origine nell’istanza di authoring di AEM, separatamente dalla pubblicazione
 
->[!VIDEO](https://video.tv.adobe.com/v/3508688/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508694/?captions=ita&learn=on){transcript=true}
 
 >[!NOTE]
 >La funzione Content Freshness (Aggiornamento contenuti) al momento esegue il targeting dei siti non di e-commerce con un blog e meno di 10.000 pagine, e la distribuzione della riscrittura alla sorgente richiede un sito AEM as a Cloud Service idoneo.
